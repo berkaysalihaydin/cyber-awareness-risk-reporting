@@ -1,6 +1,6 @@
 //
 //  ViewController.mm
-//  Farkındalık-Projem
+//  CyberAwarenessDashboard
 //
 //  Created by Berkay Salih Aydın on 29.03.2026.
 //
@@ -87,7 +87,7 @@
     overlayView.state = NSVisualEffectStateActive;
     [self.view addSubview:overlayView];
 
-    NSTextField *titleLabel = [self labelWithText:@"Siber Farkindalik Risk Analiz Merkezi"
+    NSTextField *titleLabel = [self labelWithText:@"Cyber Awareness Risk Analysis Center"
                                          fontSize:32
                                            weight:NSFontWeightBold
                                             color:[NSColor whiteColor]];

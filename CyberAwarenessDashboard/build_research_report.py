@@ -14,7 +14,7 @@ from docx.shared import Cm, Inches, Pt, RGBColor
 
 
 ROOT = Path(__file__).resolve().parent
-OUTPUT = ROOT / "Siber_Farkindalik_Arastirma_Raporu_Guncel.docx"
+OUTPUT = ROOT / "Cyber_Awareness_Research_Report.docx"
 ASSET_DIR = ROOT / "report_assets"
 ACCESS_LOG = ROOT / "access.log"
 CAPTIVE_LOG = ROOT / "captivePortalLog.txt"
@@ -36,7 +36,7 @@ TABLE_SIZE = Pt(10.5)
 TITLE_COLOR = RGBColor(0x11, 0x11, 0x11)
 HEADER_FILL = "E9EEF5"
 BORDER_COLOR = "B7C0CC"
-HEADER_TEXT = "Siber Farkındalık Araştırma Raporu"
+HEADER_TEXT = "Cyber Awareness Research Report"
 
 LIKERT_ITEMS = [
     "Şüpheli e-postalardaki bağlantılara tıklamam.",

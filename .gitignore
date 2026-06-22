@@ -7,12 +7,13 @@ __pycache__/
 *.py[cod]
 
 *.log
-Farkindalik-Projem/captivePortalLog.txt
-Farkindalik-Projem/rapor.txt
-Farkindalik-Projem/access.log
+!sample_data/*.example.log
+CyberAwarenessDashboard/captivePortalLog.txt
+CyberAwarenessDashboard/rapor.txt
+CyberAwarenessDashboard/access.log
 manual_*/
 generated_report_assets/
-Farkindalik-Projem/report_assets/analysis_dashboard_figure.png
+CyberAwarenessDashboard/report_assets/analysis_dashboard_figure.png
 
 *.env
 .env

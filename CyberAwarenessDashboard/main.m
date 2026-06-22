@@ -1,6 +1,6 @@
 //
 //  main.m
-//  Farkındalık-Projem
+//  CyberAwarenessDashboard
 //
 //  Created by Berkay Salih Aydın on 29.03.2026.
 //

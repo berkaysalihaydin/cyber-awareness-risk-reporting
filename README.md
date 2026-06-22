@@ -17,8 +17,8 @@ Real participant logs, email addresses, passwords, IP addresses, and generated r
 To test the desktop analyzer, copy the anonymous example files:
 
 ```bash
-cp sample_data/access.example.log Farkindalik-Projem/access.log
-cp sample_data/captive_portal.example.log Farkindalik-Projem/captivePortalLog.txt
+cp sample_data/access.example.log CyberAwarenessDashboard/access.log
+cp sample_data/captive_portal.example.log CyberAwarenessDashboard/captivePortalLog.txt
 ```
 
 ## Safe Demo
@@ -27,7 +27,7 @@ Open `phishing-awareness-demo/index.html` in a browser. The form is intentionall
 
 ## macOS Application
 
-Open `Farkindalik-Projem.xcodeproj` in Xcode and run the application. The analyzer reads the local example log formats, groups events, calculates awareness risk, and produces a report.
+Open `CyberAwarenessDashboard.xcodeproj` in Xcode and run the application. The analyzer reads the local example log formats, groups events, calculates awareness risk, and produces a report.
 
 ## Ethical Use
 
