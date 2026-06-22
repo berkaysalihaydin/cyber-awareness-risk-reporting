@@ -1,0 +1,7 @@
+Bu adıma geldiğinizde aşağıdaki komutla apache2 servisini başlatınız.
+
+service apache2 restart
+
+Eğer başlatırken hata alırsanız aşağıdaki komutu kullanınız. İki kez de çalıştırabilirsiniz.
+
+a2enmod rewrite && service apache2 restart

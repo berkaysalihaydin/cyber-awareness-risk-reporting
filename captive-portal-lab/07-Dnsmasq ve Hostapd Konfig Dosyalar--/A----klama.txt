@@ -1,0 +1,1 @@
+CPortal klasörünü root kullanıcısının dizini altına (/root/) kopyalayınız.

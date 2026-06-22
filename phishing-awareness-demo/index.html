@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Phishing Awareness Training Demo</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main>
+      <section class="training-panel" aria-labelledby="training-title">
+        <p class="label">Controlled Training Environment</p>
+        <h1 id="training-title">Account verification</h1>
+        <p class="intro">This page demonstrates the warning signs of an unexpected sign-in request.</p>
+        <form id="training-form">
+          <label for="training-email">Email</label>
+          <input id="training-email" type="email" autocomplete="off" placeholder="name@example.com">
+          <label for="training-password">Password</label>
+          <input id="training-password" type="password" autocomplete="off" placeholder="Do not enter a real password">
+          <button type="submit">Continue</button>
+        </form>
+        <div id="lesson" class="lesson" hidden>
+          <h2>Pause before you submit</h2>
+          <p>Verify the domain, inspect the sender, avoid unexpected login links, and report suspicious requests. No entered value was transmitted or stored.</p>
+        </div>
+      </section>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

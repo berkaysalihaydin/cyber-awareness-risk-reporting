@@ -1,0 +1,5 @@
+Sahte access point oluşturmak, bağlananlara IP dağıtabilmek ve captive portal sayfasına yönlendirebilmek için aşağıdaki komutla gerekli üç aracı yükleyiniz.
+
+apt install dnsmasq hostapd apache2 -y
+
+Buradan sonra restart'a gidiniz.

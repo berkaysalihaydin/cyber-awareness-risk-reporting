@@ -1,0 +1,13 @@
+Bu adıma geldiğinizde aşağıdaki komutları kullanarak WiFi yayınına bağlanacak olanları yönlendirmek için hazırlanınız.
+
+
+#Kali (Debian) için IP yönlendirmenin açılmasını istiyoruz.
+echo 1 > /proc/sys/net/ipv4/ip_forward
+
+
+#Bağlananların ve DHCP'nin dağıttığı IP aralığı için rota olarak 192.168.10.1'i belirliyoruz.
+route add -net 192.168.10.0 netmask 255.255.255.0 gw 192.168.10.1
+
+
+#wlan0 kartının yönlendirme kabul edeceğini belirtiyoruz.
+iptables --append FORWARD --in-interface wlan0 -j ACCEPT

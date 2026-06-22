@@ -1,0 +1,10 @@
+Bu adıma geldiğinizde aşağıdaki komutlar ile WiFi ethernet kartını monitör moda geçirip IP atayınız. 
+(ifconfig komutuyla adaptörün takılı ve wlan0 adında olduğunuzdan emin olunuz.)
+
+
+ifconfig
+airmon-ng start wlan0
+ifconfig wlan0 up 192.168.10.1/24
+
+
+(Tekrar ifconfig komutuyla wlan0'ın 192.168.10.1 IP'sini aldığından emin olunuz.)

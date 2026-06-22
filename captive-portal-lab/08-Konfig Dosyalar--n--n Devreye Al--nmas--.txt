@@ -1,0 +1,9 @@
+Bu adıma geldiğinizde aşağıdaki komutlar ile dnsmasq.conf ve hostapd.conf dosyalarının okutularak devreye alınmasını sağlayınız.
+
+
+kill `pidof dnsmasq`
+dnsmasq -C /root/CPortal/dnsmasq.conf -d
+
+
+Ayrı bir terminal veya terminal sekmesinde aşağıdaki komutu da çalıştırınız.
+hostapd /root/CPortal/hostapd.conf

@@ -1,0 +1,5 @@
+Aşağıdaki komutla wlan0 kartı üzerinden geçen trafiği cportal.cap isimli dosyada yakalayınız.
+
+tshark -i wlan0 -w cportal.cap
+
+Oluşan cap dosyasını Wireshark'ta açıp trafiği inceleyebilirsiniz.
